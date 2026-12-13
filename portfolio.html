@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Ryometo — Portfolio</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Figtree:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
+    <link rel="stylesheet" href="shared.css" />
+    <link rel="stylesheet" href="portfolio.css" />
+    <link rel="stylesheet" href="services.css" />
+    <link rel="stylesheet" href="gallery.css" />
+    <link rel="stylesheet" href="contact.css" />
+  </head>
+  <body data-page="home">
+    <div id="nav"></div>
+    <main>
+      <section class="wrap hero" id="home" style="padding-top: 5rem">
+        <div>
+          <h1><span>RYO</span><span class="out">METO</span></h1>
+          <p class="role">I’m a <b id="type"></b><i class="cur"></i></p>
+          <p class="lead">
+            Computer Science student building things for the web, one commit at
+            a time. I make websites, landing pages and video edits for people
+            and small businesses.
+          </p>
+          <div class="row">
+            <a class="btn" href="#services">What I can do for you</a>
+            <a class="btn ghost" href="#about">About me</a>
+            <a class="btn ghost" href="#contact">Contact me</a>
+          </div>
+        </div>
+        <div class="me">
+          <div class="pic">
+            <span>Add your photo:<br />images/profile.jpg</span
+            ><img src="image/nh.jpg" alt="Ryometo" onerror="this.remove()" />
+          </div>
+        </div>
+      </section>
+
+      <section class="wrap" id="about">
+        <h2>About me</h2>
+        <div class="split">
+          <div class="rv">
+            <p>
+              I’m an aspiring software engineer who learns by building.
+              Websites, link pages and an anime directory are my practice
+              ground, and I want to turn that practice into real projects for
+              real clients.
+            </p>
+            <p style="margin-top: 0.8rem" class="mut">
+              I’m still growing, so I only offer what I can deliver well, and I
+              tell you honestly what I’m still learning.
+            </p>
+            <div class="stats">
+              <div>
+                <b data-n="10">0</b><span class="mut sm">Services listed</span>
+              </div>
+              <div>
+                <b data-n="7">0</b><span class="mut sm">Sample projects</span>
+              </div>
+              <div>
+                <b data-n="6">0</b><span class="mut sm">Tools I use</span>
+              </div>
+            </div>
+            <!-- <div class="row"><a class="btn ghost" id="cv" href="#" download hidden>Download CV</a></div> -->
+          </div>
+          <div class="rv">
+            <h3>
+              Skills
+              <span class="mut sm">(a visual guide, not a test score)</span>
+            </h3>
+            <br />
+            <div class="bar" data-lv="80">
+              <div><span>HTML5</span></div>
+              <i></i>
+            </div>
+            <div class="bar" data-lv="75">
+              <div><span>CSS3</span></div>
+              <i></i>
+            </div>
+            <div class="bar" data-lv="60">
+              <div><span>JavaScript</span></div>
+              <i></i>
+            </div>
+            <div class="bar" data-lv="70">
+              <div><span>Responsive design</span></div>
+              <i></i>
+            </div>
+            <div class="bar" data-lv="55">
+              <div><span>UI design basics</span></div>
+              <i></i>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="wrap tight">
+        <h2>Learning journey</h2>
+        <div class="tl rv">
+          <div>
+            <b>HTML and CSS</b>
+            <p class="mut">
+              Learned page structure, layout and responsive design.
+            </p>
+          </div>
+          <div>
+            <b>JavaScript</b>
+            <p class="mut">
+              Added search, filters, themes and saved settings to my pages.
+            </p>
+          </div>
+          <div>
+            <b>RyometoHub</b>
+            <p class="mut">
+              Built and published my own multi-page anime directory.
+            </p>
+          </div>
+          <div>
+            <b>Client services</b>
+            <p class="mut">
+              Now preparing to build websites and edits for clients.
+            </p>
+          </div>
+        </div>
+      </section>
+      <section class="wrap tight" id="services">
+        <h2>Services</h2>
+        <p class="lead">
+          Websites, landing pages, posters and video edits for individuals and
+          small businesses. Every website is built with HTML, CSS and
+          JavaScript.
+        </p>
+        <h3>Website projects</h3>
+        <p class="mut">Open a live project and scroll through it here, or open the full website in a new tab.</p>
+        <div class="project-grid" id="projects"></div>
+        <div
+          class="slider"
+          id="slider"
+          role="region"
+          aria-roledescription="carousel"
+          aria-label="Pictures of my work"
+        ></div>
+        <div class="grid" id="svc"></div>
+      </section>
+      <section class="wrap tight" id="gallery">
+        <h2>Gallery</h2>
+        <p class="lead">
+          A look at what I can make: posters, website pages, photo edits and
+          videos. Select a category or open a picture to see it larger.
+        </p>
+        <div class="filters" id="filters"></div>
+        <div class="gal" id="gal"></div>
+      </section>
+      <section class="wrap tight" id="how-i-work">
+        <h2>How I work</h2>
+        <div class="steps">
+          <div class="step rv">
+            <h3>Discuss</h3>
+            <p class="mut">You tell me what you need and who it's for.</p>
+          </div>
+          <div class="step rv">
+            <h3>Plan</h3>
+            <p class="mut">We agree on the design, features and timeline.</p>
+          </div>
+          <div class="step rv">
+            <h3>Create</h3>
+            <p class="mut">I build the website or edit the media.</p>
+          </div>
+          <div class="step rv">
+            <h3>Review</h3>
+            <p class="mut">You check the work and send feedback.</p>
+          </div>
+          <div class="step rv">
+            <h3>Deliver</h3>
+            <p class="mut">You receive the finished files or live website.</p>
+          </div>
+        </div>
+      </section>
+      <section class="wrap tight">
+        <div class="cta rv">
+          <h2>Have a project in mind?</h2>
+          <p>
+            Tell me what you need and I’ll tell you honestly whether I can help.
+          </p>
+          <div class="row">
+            <a class="btn" href="#services">See my services</a
+            ><a class="btn ghost" href="#contact">Contact me</a>
+          </div>
+        </div>
+      </section>
+      <section class="wrap" id="contact">
+        <h2>Contact me</h2>
+        <p class="lead">
+          Tell me about your project. The form opens your email app with the
+          message filled in, so nothing is sent until you press Send there.
+        </p>
+        <div class="split contact-split">
+          <div class="card rv" id="cform"></div>
+          <div class="rv contact-links" id="clinks"></div>
+        </div>
+      </section>
+
+      <!-- <section class="wrap tight">
+    <h2>Featured project</h2>
+    <a class="card rv" href="hub.html" style="display:block">
+      <div class="ic"><i class="fa-solid fa-torii-gate"></i></div>
+      <h3>RyometoHub</h3>
+      <p class="mut">A bilingual anime site directory with search, favourites, character cards and nine colour themes, built with plain HTML, CSS and JavaScript.</p>
+      <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+    </a>
+  </section> -->
+    </main>
+    <script src="config.js"></script>
+    <script src="shared.js"></script>
+    <script src="portfolio.js"></script>
+    <script src="services.js"></script>
+    <script src="gallery.js"></script>
+    <script src="contact.js"></script>
+  </body>
+</html>

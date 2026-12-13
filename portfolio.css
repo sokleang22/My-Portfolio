@@ -1,0 +1,169 @@
+/* portfolio.css — home page only: hero, your photo, skills, stats, timeline */
+h1 {
+  font: clamp(5.5rem, 17vw, 12rem)/0.84 "Bebas Neue";
+  letter-spacing: 0.01em;
+}
+#home,
+#services,
+#gallery,
+#contact,
+#about {
+  scroll-margin-top: 5.5rem;
+}
+#services #slider {
+  margin: 2rem 0;
+}
+#services #svc {
+  margin-top: 2rem;
+}
+#services .subheading {
+  margin-top: 3rem;
+}
+#services .steps {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 1rem;
+  counter-reset: s;
+}
+#services .step {
+  padding: 1.2rem;
+  border-top: 2px solid var(--ink);
+}
+#services .step::before {
+  counter-increment: s;
+  content: counter(s);
+  font: 2.4rem "Bebas Neue";
+  color: var(--ac);
+}
+#contact .contact-split {
+  margin-top: 2.5rem;
+}
+#contact .contact-links {
+  display: grid;
+  gap: 1rem;
+  align-content: start;
+}
+h1 span {
+  display: block;
+}
+.out {
+  color: transparent;
+  -webkit-text-stroke: 3px var(--ink);
+}
+.role {
+  font:
+    500 1.15rem "JetBrains Mono",
+    monospace;
+  color: var(--ac);
+  margin: 1.4rem 0 0.6rem;
+}
+.cur {
+  display: inline-block;
+  width: 2px;
+  height: 1.1em;
+  background: var(--ac);
+  margin-left: 2px;
+  vertical-align: middle;
+  animation: bl 1s steps(1) infinite;
+}
+@keyframes bl {
+  50% {
+    opacity: 0;
+  }
+}
+.bar {
+  margin-bottom: 1rem;
+}
+.bar div {
+  display: flex;
+  justify-content: space-between;
+  font-weight: 600;
+}
+.bar i {
+  display: block;
+  height: 8px;
+  border-radius: 9px;
+  background: #e6e7ea;
+  margin-top: 0.3rem;
+  overflow: hidden;
+}
+.bar i::after {
+  content: "";
+  display: block;
+  height: 100%;
+  width: var(--w, 0%);
+  background: var(--ink);
+  border-radius: 9px;
+  transition: width 1.3s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+.stats {
+  display: flex;
+  gap: 2.5rem;
+  margin-top: 1.5rem;
+  flex-wrap: wrap;
+}
+.stats b {
+  display: block;
+  font: 3rem/1 "Bebas Neue";
+}
+.tl {
+  border-left: 2px solid var(--line);
+  padding-left: 1.6rem;
+  display: grid;
+  gap: 1.4rem;
+}
+.tl div {
+  position: relative;
+}
+.tl div::before {
+  content: "";
+  position: absolute;
+  left: -2.05rem;
+  top: 0.45rem;
+  width: 11px;
+  height: 11px;
+  border-radius: 50%;
+  background: var(--ac);
+  box-shadow: 0 0 0 4px #fff;
+}
+.hero {
+  display: grid;
+  grid-template-columns: 1.3fr 0.9fr;
+  gap: 2.5rem;
+  align-items: center;
+}
+.me {
+  position: relative;
+  max-width: 360px;
+  width: 100%;
+  margin-left: auto;
+  animation: bob 6s ease-in-out infinite;
+}
+.me::after {
+  content: "";
+  position: absolute;
+  inset: 16px -16px -16px 16px;
+  border: 2px solid var(--ink);
+  border-radius: 28px;
+  z-index: -1;
+}
+.me .pic {
+  height: auto;
+  aspect-ratio: 4/5;
+  border-radius: 28px;
+  border: 1px solid var(--line);
+}
+@keyframes bob {
+  50% {
+    transform: translateY(-10px);
+  }
+}
+@media (max-width: 760px) {
+  .hero {
+    grid-template-columns: 1fr;
+  }
+  .me {
+    margin: 1rem auto 0;
+    max-width: 260px;
+  }
+}

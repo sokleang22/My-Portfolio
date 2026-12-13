@@ -1,0 +1,8 @@
+/* contact.css — contact page only */
+#clinks .card {
+  display: block;
+  width: 100%;
+  text-align: left;
+  font: inherit;
+  cursor: pointer;
+}
