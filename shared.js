@@ -67,7 +67,7 @@ function shell() {
     "beforeend",
     `<footer class="foot"><div><a class="logo" href="${navHref("portfolio.html")}">RYOMETO<b>.</b></a>
     <p class="mut">Building websites, landing pages and creative edits, one project at a time.</p></div>
-    <div class="fl">${NAV.map(([h, t]) => `<a href="${navHref(h)}">${t}</a>`).join("")}<a href="hub.html">RyometoHub</a></div>
+    <div class="fl">${NAV.map(([h, t]) => `<a href="${navHref(h)}">${t}</a>`).join("")}</div>
     <div class="fl">${SOCIAL.map(([t, h, i]) => `<a href="${h}" target="_blank" rel="noopener"><i class="${i}"></i> ${t}</a>`).join("")}</div>
     <p class="mut sm full">© ${new Date().getFullYear()} ${CONFIG.name}</p></footer>
     <button id="top" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></button><div id="toast" role="status"></div>`,

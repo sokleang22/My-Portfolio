@@ -160,6 +160,14 @@ const PROJECTS = [
     liveUrl: "https://project-iels-school.vercel.app/",
     tools: ["HTML", "CSS", "JavaScript"],
   },
+  {
+    id: "login-register-page",
+    title: "Login and Register Page",
+    description: "A simple login and registration page for a web application.",
+    cover: "image/login-register-page.png",
+    liveUrl: "https://login-register-page-liard.vercel.app/",
+    tools: ["HTML", "CSS", "JavaScript"],
+  },
 ];
 
 // Top menu: [file, label]
@@ -168,8 +176,6 @@ const NAV = [
   ["services.html", "Services"],
   ["gallery.html", "Gallery"],
   ["contact.html", "Contact"],
-  ["aboutme.html", "Personal site"],
-  ["index.html", "My Links"],
 ];
 
 /* Pictures for the services slider and the gallery.
