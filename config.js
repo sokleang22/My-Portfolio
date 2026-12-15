@@ -191,10 +191,10 @@ const NAV = [
    or change the names below. Until a file exists, a grey box shows its path.
    cat = the filter name on the Gallery page (Posters, Websites, Photos, Video). */
 const SLIDES = [
-  { img: "images/slides/slide-1.jpg", title: "Poster design", cat: "Posters" },
+  { img: "image/web2.png", title: "Poster design", cat: "Websites" },
   { img: "image/web1.png", title: "Website page design", cat: "Websites" },
-  { img: "images/slides/slide-3.jpg", title: "Landing page", cat: "Websites" },
-  { img: "images/slides/slide-4.jpg", title: "Photo edit", cat: "Photos" },
+  { img: "image/web4.png", title: "Landing page", cat: "Websites" },
+  { img: "image/web3.png", title: "", cat: "Websites" },
 ];
 const GALLERY = [
   { img: "image/Untitled-1.jpg", title: "Poster 1", cat: "Posters" },
