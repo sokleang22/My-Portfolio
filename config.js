@@ -176,6 +176,14 @@ const PROJECTS = [
     liveUrl: "https://my-coffee-store-dusky.vercel.app/",
     tools: ["HTML", "CSS", "JavaScript"],
   },
+  {
+    id: "Coffee-store",
+    title: "Coffee store",
+    description: "A coffee shop website built to showcase the store and its products.",
+    cover: "image/web4.png",
+    liveUrl: "https://my-coffee-store-dusky.vercel.app/",
+    tools: ["HTML", "CSS", "JavaScript"],
+  },
 ];
 
 // Top menu: [file, label]
