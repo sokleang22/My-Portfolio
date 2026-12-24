@@ -6,7 +6,6 @@ function typing() {
   const R = [
     "Frontend Developer",
     "Web Designer",
-    "Video Editor",
     "Creative Problem Solver",
   ];
   let i = 0,

@@ -3,7 +3,7 @@
 /* ===== EDIT THESE ===== */
 const CONFIG = {
   name: "Ryometo",
-  email: "ryometo22@gmail.com", // used by the contact form (opens your email app) and Copy email
+  email: "sokleangkun400@gmail.com", // used by the contact form (opens your email app) and Copy email
   telegram: "https://t.me/sokleang22",
   tiktok: "https://tiktok.com/@___anime.sl.edit",
   github: "https://github.com/sokleang22",
@@ -52,19 +52,19 @@ const SERVICES = [
     desc: "Responsive, interactive interfaces: landing pages, dashboards, product pages and business sites.",
     demo: { type: "ui", brand: "Pixel UI", color: "#4f46e5" },
   },
-  {
-    id: "video",
-    icon: "fa-film",
-    title: "Video Editing",
-    status: "ready",
-    tools: ["Transitions", "Subtitles", "Music", "Color"],
-    desc: "Edits for social media, YouTube, ads and personal projects, with text, effects and colour adjustments.",
-    demo: {
-      type: "video",
-      src: "video/content video.mp4",
-      poster: "image/Screenshot 2026-11-27 093539.png",
-    },
-  },
+  // {
+  //   id: "video",
+  //   icon: "fa-film",
+  //   title: "Video Editing",
+  //   status: "ready",
+  //   tools: ["Transitions", "Subtitles", "Music", "Color"],
+  //   desc: "Edits for social media, YouTube, ads and personal projects, with text, effects and colour adjustments.",
+  //   demo: {
+  //     type: "video",
+  //     src: "video/content video.mp4",
+  //     poster: "image/Screenshot 2026-11-27 093539.png",
+  //   },
+  // },
   {
     id: "photo",
     icon: "fa-image",
