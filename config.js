@@ -191,13 +191,13 @@ const NAV = [
    or change the names below. Until a file exists, a grey box shows its path.
    cat = the filter name on the Gallery page (Posters, Websites, Photos, Video). */
 const SLIDES = [
-  { img: "image/web2.png", title: "Poster design", cat: "Websites" },
-  { img: "image/web1.png", title: "Website page design", cat: "Websites" },
-  { img: "image/web4.png", title: "Landing page", cat: "Websites" },
-  { img: "image/web3.png", title: "", cat: "Websites" },
+  { img: "image/web2.png", title: "School Website", cat: "Websites" },
+  { img: "image/web1.png", title: "Coffee Website", cat: "Websites" },
+  { img: "image/web4.png", title: "Coffee Website", cat: "Websites" },
+  { img: "image/web3.png", title: "Login Register", cat: "Websites" },
 ];
 const GALLERY = [
-  { img: "image/Untitled-1.jpg", title: "Poster 1", cat: "Posters" },
+  { img: "image/Untitled-1.jpg", title: "Website", cat: "Posters" },
   { img: "image/Untitled-2.jpg", title: "Poster 2", cat: "Posters" },
   { img: "images/work/poster-3.jpg", title: "Poster 3", cat: "Posters" },
   ...PROJECTS.map((project) => ({
@@ -206,6 +206,6 @@ const GALLERY = [
     cat: "Websites",
     projectId: project.id,
   })),
-  { img: "images/work/photo-1.jpg", title: "Photo edit 1", cat: "Photos" },
-  { img: "images/work/video-1.jpg", title: "Video thumbnail", cat: "Video" },
+  // { img: "images/work/photo-1.jpg", title: "Photo edit 1", cat: "Photos" },
+  // { img: "images/work/video-1.jpg", title: "Video thumbnail", cat: "Video" },
 ];

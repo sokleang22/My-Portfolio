@@ -190,7 +190,7 @@ function wireForm(f) {
 
 /* ---------- pictures + gallery (used by the services and gallery pages) ---------- */
 const pic = (x) =>
-  `<div class="pic"><span>Add your image:<br>${x.img}</span><img src="${x.img}" alt="${x.title}" loading="lazy" onerror="this.remove()"></div>`;
+  `<div class="pic"><img src="${x.img}" alt="${x.title}" loading="lazy" onerror="this.remove()"></div>`;
 function gallery(box, items) {
   box.innerHTML = items.length
     ? items
