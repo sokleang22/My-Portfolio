@@ -177,11 +177,11 @@ const PROJECTS = [
     tools: ["HTML", "CSS", "JavaScript"],
   },
   {
-    id: "Coffee-store",
-    title: "Coffee store",
-    description: "A coffee shop website built to showcase the store and its products.",
-    cover: "image/web4.png",
-    liveUrl: "https://my-coffee-store-dusky.vercel.app/",
+    id: "Bio Link",
+    title: "Bio Link Page",
+    description: "A modern, responsive Bio Link Landing Website that brings all your social media, portfolio, projects, and contact links together in one stylish, customizable, and interactive digital profile.",
+    cover: "image/web5.png",
+    liveUrl: "https://bio-link-landing-page.vercel.app/",
     tools: ["HTML", "CSS", "JavaScript"],
   },
 ];
