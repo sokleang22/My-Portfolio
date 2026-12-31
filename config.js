@@ -153,11 +153,11 @@ const PROJECTS = [
     tools: ["HTML", "CSS", "JavaScript"],
   },
   {
-    id: "iels-school",
-    title: "IELS School project",
-    description: "A multi-page anime directory with search, favourites and theme options.",
-    cover: "image/web2.png",
-    liveUrl: "https://project-iels-school.vercel.app/",
+    id: "",
+    title: "",
+    description: "",
+    cover: "",
+    liveUrl: "",
     tools: ["HTML", "CSS", "JavaScript"],
   },
   {
@@ -182,6 +182,14 @@ const PROJECTS = [
     description: "A modern, responsive Bio Link Landing Website that brings all your social media, portfolio, projects, and contact links together in one stylish, customizable, and interactive digital profile.",
     cover: "image/web5.png",
     liveUrl: "https://bio-link-landing-page.vercel.app/",
+    tools: ["HTML", "CSS", "JavaScript"],
+  },
+  {
+    id: "Ryometo-Coffee-store",
+    title: "Coffee Store Landing Page",
+    description: "",
+    cover: "image/web6.png",
+    liveUrl: "https://ryometo-coffee-ryometo-coffee.vercel.app/",
     tools: ["HTML", "CSS", "JavaScript"],
   },
 ];
