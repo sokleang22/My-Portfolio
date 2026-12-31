@@ -187,7 +187,7 @@ const PROJECTS = [
   {
     id: "Ryometo-Coffee-store",
     title: "Coffee Store Landing Page",
-    description: "",
+    description: "A stylish coffee shop website featuring handcrafted coffee, delicious treats, premium beverages, and a cozy atmosphere.",
     cover: "image/web6.png",
     liveUrl: "https://ryometo-coffee-ryometo-coffee.vercel.app/",
     tools: ["HTML", "CSS", "JavaScript"],
